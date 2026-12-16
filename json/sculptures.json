@@ -1,0 +1,47 @@
+[
+    {
+        "id": "snake",
+        "name": "Snake",
+        "shortDesc": "A large, twisting kinetic steel sculpture that moves with the wind.",
+        "images": ["assets/images/snake1.jpg", "assets/images/snake2.jpg", "assets/images/snake3.jpg"],
+        "artist": "Phil Price",
+        "date": "2014",
+        "location": "Mølleparken",
+        "locationUrl": "https://maps.app.goo.gl/8McL8PZ5hShZeSsR8",
+        "aboutTheArtist": "Born in Nelson, New Zealand (1965), Phil Price graduated in sculpture from the University of Canterbury in 1990 and divides his time between Lyttelton, New Zealand, and Melbourne, Australia. Since 2000 he has focused on large-scale, wind-activated kinetic sculpture and is regarded by institutions such as Christchurch Art Gallery as one of the foremost kinetic sculptors of his generation.",
+        "inspiration": "Drawing on natural motion and Price's childhood memory of Genesis, Snake references the biblical Fall of Man—specifically the serpent in the Garden of Eden tempting Eve to eat the forbidden apple to gain knowledge of good and evil.",
+        "creation": "Price keeps design and fabrication in-house, moving from hand sketches to digital animations. Cataloged at 9 meters (2013; documented at 910 x 12.7 x 127 cm), Snake uses carbon fibre, precision bearings, lead, and steel so its upper segments pivot smoothly in even the slightest breeze like a giant mobile.",
+        "placement": "First exhibited along Aarhus's South Beach (Tangkrogen) at Sculpture by the Sea in 2013, Snake received the highest rating from festival guests as Audience Favorite. Aarhus City Council subsequently purchased it and installed it in Mølleparken in 2014 during the park's major refurbishment linking ARoS Art Museum and the Latin Quarter.",
+        "extra": "Locally nicknamed Slangen, the Aarhus work is cataloged as Big Snake (9 m)—part of a small series alongside 2.1 m and 3.5 m versions and a later Canberra edition. Price engineers his carbon-fibre composites to withstand harsh coastal and urban climates and travels on-site to oversee major installations."
+    },
+    {
+        "id": "magic-mushrooms",
+        "name": "Magic Mushrooms",
+        "shortDesc": "A surreal public artwork that plays with the relationship between sculpture, architecture and the surrounding city.",
+        "images": ["assets/images/mm1.jpg", "assets/images/mm2.jpg", "assets/images/mm3.jpg"],
+        "artist": "Elmgreen & Dragset",
+        "date": "2015",
+        "location": "Dokk1",
+        "locationUrl": "https://maps.app.goo.gl/mPWKL8jyh6Fhy2LVA",
+        "aboutTheArtist": "Berlin-based Danish-Norwegian duo Michael Elmgreen (b. 1961, Copenhagen) and Ingar Dragset (b. 1969, Trondheim) have collaborated since 1995. Known for subversive humor and wit addressing social and cultural themes, their prominent public works include Prada Marfa (2005), Han (2012), London's Fourth Plinth commission (2012), and The Hive at New York's Penn Station (2020).",
+        "inspiration": "The duo explored the enduring dream of imaginary cities reachable only through the mind, creating 'architecture within architecture' that challenges visitors' perception from different angles. Its title playfully points to how flipping a metropolis upside down breaks with reality, evoking the altered perception of time and space linked to psychedelic mushrooms.",
+        "creation": "Hanging upside down beneath Dokk1's tilted media ramp above the basement parking area, the 1:100-scale fictional city spans roughly 11 x 25–29 meters. Built with Modellerbox, Moto Muto, Schmidt Hammer Lassen, and Plan Trapper A/S, it comprises 176–178 aluminium buildings (up to 2–2.8 m tall, weighing 21–21.3 tons) lit by 16,800 individually controlled LEDs wired with 1.5 km of cable, paired with a Google Earth-style aerial print along the elevator shaft.",
+        "placement": "Commissioned under Aarhus's 1% municipal public-art rule during the Urban Mediaspace Aarhus harbour renewal, Magic Mushrooms won the first and largest of three art tenders for Dokk1. It was selected for its international artistic caliber and iconic, building-integrated presence meant to surprise and attract visitors.",
+        "extra": "The work carried a 6.7 million DKK budget framework. Suspended over Dokk1's automated underground parking facility (P-anlægget), it often serves as an unexpected find beneath the library and has been featured in Aarhus Festuge's light-festival programming."
+    },
+    {
+        "id": "poseidon",
+        "name": "Poseidon",
+        "shortDesc": "An unusual contemporary sculpture located at Hack Kampmanns Plads.",
+        "images": ["assets/images/poseidon1.jpg", "assets/images/poseidon2.jpg", "assets/images/poseidon3.jpg"],
+        "artist": "A Kassen",
+        "date": "2017",
+        "location": "Harbourfront",
+        "locationUrl": "https://maps.app.goo.gl/dFfrympUWKisBKwn6",
+        "aboutTheArtist": "Founded in 2004, A Kassen is a Copenhagen- and Berlin-based Danish collective of four 2007 Royal Danish Academy of Fine Arts graduates: Christian Bretton-Meyer, Morten Steen Hebsgaard, Søren Petersen, and Tommy Petersen. They are known for conceptual, tongue-in-cheek, site-specific art and performance-driven Bronze Pour sculptures such as River Man (2016) in Norway.",
+        "inspiration": "Named after the Greek god of the sea, Poseidon hands authorship over to natural forces—letting the harbour water itself act as the sculptor to produce an organic, unscripted form reflecting sea and city.",
+        "creation": "In April 2016, during an open public event, A Kassen poured 30 kg of molten bronze directly into the cold harbour basin outside Dokk1, twisting the metal into thousands of unique fragments. The artists selected a single miniature piece and enlarged it via computer scanning and CNC milling into a 2.5-ton bronze sculpture measuring 2 x 4 meters (2.5 x 2.5 m per Dokk1 brochure).",
+        "placement": "Commissioned under the same 1% municipal public-art rule as Magic Mushrooms after winning the outdoor harbour-space tender, Poseidon sits on the dockside promenade at Hack Kampmanns Plads between Dokk1 and Pakhus 13—permanently overlooking the harbour waters that shaped it.",
+        "extra": "Commissioned within a 1.9 million DKK (excl. VAT) budget, Poseidon was named one of Denmark's #TOP50 public artworks by the Danish Club's art panel. The collective's name refers to Denmark's unemployment insurance funds (a-kasse), and the sculpture stands beside Aarhus's former Customs House (Toldkammer), designed by Hack Kampmann."
+    }
+]

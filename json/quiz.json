@@ -1,0 +1,182 @@
+[
+    {
+        "sculpture": "Snake",
+        "questions": [
+            {
+            "question": "Who is the artist behind the kinetic sculpture 'Snake' in Mølleparken?",
+            "options": [
+            "Olafur Eliasson",
+            "Phil Price",
+            "Ingar Dragset",
+            "Jeppe Hein"
+            ],
+            "correctAnswer": "Phil Price",
+            "explanation": "New Zealand-born kinetic sculptor Phil Price created 'Snake', which was installed in Mølleparken in 2014."
+            },
+            {
+            "question": "What powers the movement of 'Snake'?",
+            "options": [
+            "Solar-powered electric motors",
+            "Underground hydraulic pumps",
+            "Natural wind and precision bearings",
+            "A manual crank turned by visitors"
+            ],
+            "correctAnswer": "Natural wind and precision bearings",
+            "explanation": "Built from lightweight carbon fibre, lead, steel, and precision bearings, its upper segments pivot smoothly in even the slightest breeze like a giant mobile."
+            },
+            {
+            "question": "What story inspired Phil Price when designing 'Snake'?",
+            "options": [
+            "Norse mythology's Midgard Serpent",
+            "The biblical serpent in the Garden of Eden",
+            "A traditional Māori sea legend",
+            "The River Aarhus winding to the sea"
+            ],
+            "correctAnswer": "The biblical serpent in the Garden of Eden",
+            "explanation": "Drawing on childhood memories of Genesis, Price referenced the serpent tempting Eve with the forbidden apple in the Garden of Eden."
+            },
+            {
+            "question": "How did Aarhus City Council decide to acquire 'Snake' in 2014?",
+            "options": [
+            "It won Audience Favorite at Sculpture by the Sea 2013",
+            "It was donated by the New Zealand government",
+            "It was commissioned under the 1% municipal art rule",
+            "It won an architectural competition for ARoS"
+            ],
+            "correctAnswer": "It won Audience Favorite at Sculpture by the Sea 2013",
+            "explanation": "First shown at Tangkrogen during Sculpture by the Sea in 2013, 'Snake' received the highest guest rating as Audience Favorite, prompting the city to buy it."
+            },
+            {
+            "question": "What is the local nickname and approximate height of the Aarhus sculpture?",
+            "options": [
+            "'Ormen' at 5 meters",
+            "'Slangen' at 9 meters",
+            "'Vinden' at 15 meters",
+            "'Dragen' at 12 meters"
+            ],
+            "correctAnswer": "'Slangen' at 9 meters",
+            "explanation": "Locally nicknamed 'Slangen', the Aarhus piece is cataloged as 'Big Snake' and stands 9 meters (910 cm) tall."
+            }
+        ]
+    },
+    {
+        "sculpture": "Magic Mushrooms",
+        "questions": [
+            {
+            "question": "Which artist duo created 'Magic Mushrooms' at Dokk1?",
+            "options": [
+            "Superflex",
+            "A Kassen",
+            "Elmgreen & Dragset",
+            "Gilbert & George"
+            ],
+            "correctAnswer": "Elmgreen & Dragset",
+            "explanation": "Berlin-based Danish-Norwegian duo Michael Elmgreen and Ingar Dragset created 'Magic Mushrooms' in 2015."
+            },
+            {
+            "question": "Where exactly is 'Magic Mushrooms' installed?",
+            "options": [
+            "Floating in the harbour basin outside Dokk1",
+            "On the rooftop terrace overlooking Aarhus Bay",
+            "Hanging upside down beneath Dokk1's tilted media ramp above the parking area",
+            "Inside the main children's reading hall"
+            ],
+            "correctAnswer": "Hanging upside down beneath Dokk1's tilted media ramp above the parking area",
+            "explanation": "The 1:100-scale fictional metropolis hangs inverted beneath Dokk1's sloped exterior ramp above the automated underground parking facility."
+            },
+            {
+            "question": "Why did Elmgreen & Dragset title the inverted cityscape 'Magic Mushrooms'?",
+            "options": [
+            "The buildings are shaped like giant toadstools",
+            "It was funded by a Danish botanical foundation",
+            "Flipping a city upside down evokes altered perceptions of reality, time, and space",
+            "It is built out of mycelium mushroom bricks"
+            ],
+            "correctAnswer": "Flipping a city upside down evokes altered perceptions of reality, time, and space",
+            "explanation": "The playful title points to how inverting a metropolis breaks with physical reality, echoing the altered perception associated with psychedelic mushrooms."
+            },
+            {
+            "question": "Approximately how heavy is 'Magic Mushrooms' and how many LEDs illuminate it?",
+            "options": [
+            "5 tons with 2,500 LEDs",
+            "21 tons with 16,800 LEDs",
+            "50 tons with 100,000 LEDs",
+            "10 tons with 8,000 LEDs"
+            ],
+            "correctAnswer": "21 tons with 16,800 LEDs",
+            "explanation": "Comprising 176–178 aluminium buildings, the installation weighs 21–21.3 metric tons and is lit by 16,800 individually controlled LEDs wired with 1.5 km of cable."
+            },
+            {
+            "question": "Under what municipal policy was 'Magic Mushrooms' commissioned?",
+            "options": [
+            "Aarhus's 1% public-art rule for municipal construction projects",
+            "The European Capital of Culture 2017 legacy fund",
+            "A private donation from the Salling Foundations",
+            "Sculpture by the Sea's permanent collection grant"
+            ],
+            "correctAnswer": "Aarhus's 1% public-art rule for municipal construction projects",
+            "explanation": "Commissioned under Aarhus's 1% public-art rule during the Urban Mediaspace renewal, it won the first and largest of three art tenders for Dokk1."
+            }
+        ]
+    },
+    {
+        "sculpture": "Poseidon",
+        "questions": [
+            {
+            "question": "Who created the bronze sculpture 'Poseidon' on the Aarhus harbourfront?",
+            "options": [
+            "Elmgreen & Dragset",
+            "A Kassen",
+            "Bjarke Ingels Group",
+            "Phil Price"
+            ],
+            "correctAnswer": "A Kassen",
+            "explanation": "'Poseidon' (2017) was created by A Kassen, a Copenhagen- and Berlin-based Danish collective of four artists founded in 2004."
+            },
+            {
+            "question": "How was the original shape of 'Poseidon' formed in April 2016?",
+            "options": [
+            "Carved by hand from a single block of Jutland granite",
+            "3D-printed directly from satellite data of Aarhus Bay",
+            "By pouring 30 kg of molten bronze directly into the cold harbour water",
+            "Cast from a mold of an ancient Greek statue"
+            ],
+            "correctAnswer": "By pouring 30 kg of molten bronze directly into the cold harbour water",
+            "explanation": "During a public event outside Dokk1, A Kassen poured molten bronze into the harbour basin, letting the cold water twist the metal into thousands of fragments."
+            },
+            {
+            "question": "How did the artists turn a small metal fragment into the final 2.5-ton sculpture?",
+            "options": [
+            "They welded thousands of fragments together by hand",
+            "They computer-scanned one miniature fragment and enlarged it via CNC milling",
+            "They placed the fragment inside a giant glass lens",
+            "They hammered sheets of copper over a wooden frame"
+            ],
+            "correctAnswer": "They computer-scanned one miniature fragment and enlarged it via CNC milling",
+            "explanation": "A Kassen selected a single miniature piece from the pour and scaled it up using 3D scanning and CNC milling into a 2 × 4 meter, 2.5-ton bronze sculpture."
+            },
+            {
+            "question": "Where is 'Poseidon' permanently located?",
+            "options": [
+            "In Mølleparken next to the river",
+            "Inside Dokk1's main lobby",
+            "On the dockside promenade at Hack Kampmanns Plads between Dokk1 and Pakhus 13",
+            "On the roof of ARoS Art Museum"
+            ],
+            "correctAnswer": "On the dockside promenade at Hack Kampmanns Plads between Dokk1 and Pakhus 13",
+            "explanation": "Positioned on Hack Kampmanns Plads beside the former Customs House, it permanently overlooks the exact harbour waters that shaped it."
+            },
+            {
+            "question": "What does the collective's name 'A Kassen' refer to in Danish?",
+            "options": [
+            "A wooden shipping crate",
+            "Denmark's unemployment insurance funds (a-kasse)",
+            "The first letter of the alphabet in Aarhus",
+            "A traditional bronze-casting foundry"
+            ],
+            "correctAnswer": "Denmark's unemployment insurance funds (a-kasse)",
+            "explanation": "Reflecting the collective's tongue-in-cheek humor, 'A Kassen' is a play on Denmark's unemployment insurance funds (a-kasse)."
+            }
+        ]
+    }
+]

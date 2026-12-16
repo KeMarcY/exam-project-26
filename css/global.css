@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Major+Mono+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Major+Mono+Display&family=Space+Grotesk:wght@300..700&display=swap');
+
+/*! VARIABLES ==================================================*/
+:root {
+    --color-m: #00563F;
+    --color-h: #560017;
+    --color-b: #FFFFFF;
+
+    --font-h: 'Major Mono Display';
+    --font-p: 'Space Grotesk';
+}
+
+/*! RULES ==================================================*/
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-p), sans-serif;
+}
+
+main{
+    width: 95%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/*! HEADER ==================================================*/
+header{
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    height: 60px;
+    background-color: var(--color-m);
+    display: flex;
+    align-items: center;
+
+    div{
+        width: 95%;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+header a{
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    font-family: var(--font-h);
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+    text-decoration: none;
+}
+header a img{
+    height: 40px;
+    margin: 0px;
+    display: block;
+}
+header a.header-back{
+    gap: 8px;
+}
+header a img.header-back-arrow{
+    width: 20px;
+    height: 20px;
+    transform: rotate(90deg);
+    filter: brightness(0) invert(1);
+}
+
+/*! OTHER ==================================================*/
+.hoverable{
+    transition: background-color 0.2s;
+}
+.hoverable:hover{
+    background-color: var(--color-h);
+}
